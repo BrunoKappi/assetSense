@@ -12,7 +12,7 @@ node_modules
 
 dist
 dist-ssr
-*.localcls
+*.local
  
 # Editor directories and files
 .vscode/*
@@ -46,3 +46,13 @@ git
 
 # Ignore local knowledge database
 kb_database.md
+# Environment variables
+.env.*
+!.env.example
+.env.local
+
+# Cloudflare Wrangler
+.wrangler/
+
+# Netlify
+.netlify/
